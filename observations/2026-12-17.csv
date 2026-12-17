@@ -634,3 +634,8 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Govindpuram, Ghaziabad - UPPCB",2026-12-17T06:00:00Z,69.0,28.694528,77.494705,1,live:CPCB CAAQMS via data.gov.in
 "Rauni, Greater Noida-UPPCB",2026-12-17T06:00:00Z,57.0,28.415872,77.616979,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-17T06:00:00Z,34.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Sector-62, Noida - IITM",2026-12-17T06:00:00Z,303.0,28.625115,77.360097,1,live:CPCB CAAQMS via data.gov.in
+"Sector-1, Noida - UPPCB",2026-12-17T06:00:00Z,219.0,28.5898,77.3101,1,live:CPCB CAAQMS via data.gov.in
+"Sector-110, Noida-UPPCB",2026-12-17T06:00:00Z,204.0,28.538314,77.377366,1,live:CPCB CAAQMS via data.gov.in
+"Sector-125, Noida - UPPCB",2026-12-17T06:00:00Z,161.0,28.5447608,77.3231257,1,live:CPCB CAAQMS via data.gov.in
+"Sector-143, Noida-UPPCB",2026-12-17T06:00:00Z,149.0,28.505678,77.426785,1,live:CPCB CAAQMS via data.gov.in
