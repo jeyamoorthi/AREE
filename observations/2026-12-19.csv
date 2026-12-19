@@ -1,0 +1,2 @@
+station_id,timestamp,pm25,latitude,longitude,n_stations,source
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-19T01:00:00Z,180.0,28.594004,76.909423,1,live:CPCB CAAQMS via data.gov.in
