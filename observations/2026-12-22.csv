@@ -1734,3 +1734,5 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Nathu Colony, Ballabgarh - HSPCB",2026-12-22T18:00:00Z,103.0,28.3419248,77.319699,1,live:CPCB CAAQMS via data.gov.in
 "SRM University, Modinagar - UPPCB",2026-12-22T18:00:00Z,40.0,28.798171,77.540243,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-22T18:00:00Z,24.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Sector-62, Noida - IITM",2026-12-22T18:00:00Z,332.0,28.625115,77.360097,1,live:CPCB CAAQMS via data.gov.in
+"Sector-110, Noida-UPPCB",2026-12-22T18:00:00Z,224.0,28.538314,77.377366,1,live:CPCB CAAQMS via data.gov.in
