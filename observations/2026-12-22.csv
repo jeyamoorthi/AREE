@@ -2258,3 +2258,4 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Burari, Delhi-DPCC",2026-12-22T23:00:00Z,85.0,28.769667,77.206805,1,live:CPCB CAAQMS via data.gov.in
 "SRM University, Modinagar - UPPCB",2026-12-22T23:00:00Z,43.0,28.798171,77.540243,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-22T23:00:00Z,29.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Loni, Ghaziabad - UPPCB",2026-12-22T23:00:00Z,313.0,28.757294,77.278792,1,live:CPCB CAAQMS via data.gov.in
