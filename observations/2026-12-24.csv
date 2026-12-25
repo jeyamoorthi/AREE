@@ -2353,3 +2353,37 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Nathu Colony, Ballabgarh - HSPCB",2026-12-24T23:00:00Z,69.0,28.3419248,77.319699,1,live:CPCB CAAQMS via data.gov.in
 "General Hospital, Mandikhera(Nuh) - HSPCB",2026-12-24T23:00:00Z,64.0,27.9002,76.9938,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-24T23:00:00Z,37.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Loni, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,324.0,28.757294,77.278792,1,live:CPCB CAAQMS via data.gov.in
+"RIICO Ind. Area III, Bhiwadi - RSPCB",2026-12-24T23:00:00Z,320.0,28.194909,76.862296,1,live:CPCB CAAQMS via data.gov.in
+"Prashant Garden, Khora - UPPCB",2026-12-24T23:00:00Z,313.0,28.61119,77.34206,1,live:CPCB CAAQMS via data.gov.in
+"Vasundhara, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,301.0,28.6603346,77.3572563,1,live:CPCB CAAQMS via data.gov.in
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,299.0,28.739153,77.273668,1,live:CPCB CAAQMS via data.gov.in
+"Anand Vihar, Hapur - UPPCB",2026-12-24T23:00:00Z,289.0,28.725645,77.749675,1,live:CPCB CAAQMS via data.gov.in
+"Sector-143, Noida-UPPCB",2026-12-24T23:00:00Z,286.0,28.505678,77.426785,1,live:CPCB CAAQMS via data.gov.in
+"SRM University, Modinagar - UPPCB",2026-12-24T23:00:00Z,285.0,28.798171,77.540243,1,live:CPCB CAAQMS via data.gov.in
+"Sector-39, Noida-UPPCB",2026-12-24T23:00:00Z,285.0,28.5721609,77.355669,1,live:CPCB CAAQMS via data.gov.in
+"Sector-4C Shatabdi Nagar, Meerut-UPPCB",2026-12-24T23:00:00Z,277.0,28.917088,77.664015,1,live:CPCB CAAQMS via data.gov.in
+"Wave City, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,257.0,28.646675,77.489049,1,live:CPCB CAAQMS via data.gov.in
+"Sector-125, Noida - UPPCB",2026-12-24T23:00:00Z,245.0,28.5447608,77.3231257,1,live:CPCB CAAQMS via data.gov.in
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,241.0,28.685382,77.453839,1,live:CPCB CAAQMS via data.gov.in
+"Sector-110, Noida-UPPCB",2026-12-24T23:00:00Z,240.0,28.538314,77.377366,1,live:CPCB CAAQMS via data.gov.in
+"Sector-116, Noida - UPPCB",2026-12-24T23:00:00Z,239.0,28.56923,77.393848,1,live:CPCB CAAQMS via data.gov.in
+"Sardar Patel Inter College, Baghpat - UPPCB",2026-12-24T23:00:00Z,232.0,28.964949,77.278761,1,live:CPCB CAAQMS via data.gov.in
+"MIET College, Meerut - UPPCB",2026-12-24T23:00:00Z,231.0,28.972677,77.641018,1,live:CPCB CAAQMS via data.gov.in
+"Sector-150, Noida-UPPCB",2026-12-24T23:00:00Z,231.0,28.433336,77.479508,1,live:CPCB CAAQMS via data.gov.in
+"Gaur Yamuna City, Greater Noida-UPPCB",2026-12-24T23:00:00Z,228.0,28.303897,77.562774,1,live:CPCB CAAQMS via data.gov.in
+"Knowledge Park-III, Greater Noida - UPPCB",2026-12-24T23:00:00Z,221.0,28.47272,77.482,1,live:CPCB CAAQMS via data.gov.in
+"Sector-1, Noida - UPPCB",2026-12-24T23:00:00Z,221.0,28.5898,77.3101,1,live:CPCB CAAQMS via data.gov.in
+"Gautam Buddha University, Greater Noida-UPPCB",2026-12-24T23:00:00Z,217.0,28.4165,77.52034,1,live:CPCB CAAQMS via data.gov.in
+"Ganga Nagar, Meerut - UPPCB",2026-12-24T23:00:00Z,213.0,28.999264,77.7590354,1,live:CPCB CAAQMS via data.gov.in
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-24T23:00:00Z,207.0,28.684514,77.536291,1,live:CPCB CAAQMS via data.gov.in
+"Ghodi Bachheda, Greater Noida-UPPCB",2026-12-24T23:00:00Z,204.0,28.472822,77.588066,1,live:CPCB CAAQMS via data.gov.in
+"Knowledge Park - V, Greater Noida - UPPCB",2026-12-24T23:00:00Z,186.0,28.557054,77.453663,1,live:CPCB CAAQMS via data.gov.in
+"Nagar Palika Parishad, Baraut - UPPCB",2026-12-24T23:00:00Z,169.0,29.09956,77.26235,1,live:CPCB CAAQMS via data.gov.in
+"Govindpuram, Ghaziabad - UPPCB",2026-12-24T23:00:00Z,158.0,28.694528,77.494705,1,live:CPCB CAAQMS via data.gov.in
+"Yamunapuram, Bulandshahr - UPPCB",2026-12-24T23:00:00Z,156.0,28.406963,77.849831,1,live:CPCB CAAQMS via data.gov.in
+"Pallavpuram Phase 2, Meerut - UPPCB",2026-12-24T23:00:00Z,130.0,29.06351,77.709723,1,live:CPCB CAAQMS via data.gov.in
+"Jai Bhim Nagar, Meerut - UPPCB",2026-12-24T23:00:00Z,121.0,28.9535882,77.7622941,1,live:CPCB CAAQMS via data.gov.in
+"Kalindi Kunj, Khurja - UPPCB",2026-12-24T23:00:00Z,115.0,28.2348927,77.8683002,1,live:CPCB CAAQMS via data.gov.in
+"Rauni, Greater Noida-UPPCB",2026-12-24T23:00:00Z,109.0,28.415872,77.616979,1,live:CPCB CAAQMS via data.gov.in
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-24T23:00:00Z,54.0,28.737621,77.311662,1,live:CPCB CAAQMS via data.gov.in
