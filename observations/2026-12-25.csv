@@ -2450,3 +2450,5 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Sector-62, Noida - IITM",2026-12-25T23:00:00Z,43.0,28.625115,77.360097,1,live:CPCB CAAQMS via data.gov.in
 "General Hospital, Mandikhera(Nuh) - HSPCB",2026-12-25T23:00:00Z,33.0,27.9002,76.9938,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-25T23:00:00Z,26.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Knowledge Park-III, Greater Noida - UPPCB",2026-12-25T23:00:00Z,151.0,28.47272,77.482,1,live:CPCB CAAQMS via data.gov.in
+"Knowledge Park - V, Greater Noida - UPPCB",2026-12-25T23:00:00Z,137.0,28.557054,77.453663,1,live:CPCB CAAQMS via data.gov.in
