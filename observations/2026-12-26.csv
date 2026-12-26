@@ -106,3 +106,5 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-26T01:00:00Z,49.0,28.737621,77.311662,1,live:CPCB CAAQMS via data.gov.in
 "General Hospital, Mandikhera(Nuh) - HSPCB",2026-12-26T01:00:00Z,33.0,27.9002,76.9938,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-26T01:00:00Z,25.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
+"Gautam Buddha University, Greater Noida-UPPCB",2026-12-26T01:00:00Z,140.0,28.4165,77.52034,1,live:CPCB CAAQMS via data.gov.in
+"Rauni, Greater Noida-UPPCB",2026-12-26T01:00:00Z,83.0,28.415872,77.616979,1,live:CPCB CAAQMS via data.gov.in
