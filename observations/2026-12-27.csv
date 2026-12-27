@@ -616,3 +616,14 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Shyam Nagar, Palwal - HSPCB",2026-12-27T06:00:00Z,74.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-27T06:00:00Z,43.0,28.737621,77.311662,1,live:CPCB CAAQMS via data.gov.in
 "General Hospital, Mandikhera(Nuh) - HSPCB",2026-12-27T06:00:00Z,39.0,27.9002,76.9938,1,live:CPCB CAAQMS via data.gov.in
+"Sector-62, Noida - IITM",2026-12-27T06:00:00Z,335.0,28.625115,77.360097,1,live:CPCB CAAQMS via data.gov.in
+"Sector-39, Noida-UPPCB",2026-12-27T06:00:00Z,243.0,28.5721609,77.355669,1,live:CPCB CAAQMS via data.gov.in
+"Sector-125, Noida - UPPCB",2026-12-27T06:00:00Z,238.0,28.5447608,77.3231257,1,live:CPCB CAAQMS via data.gov.in
+"Sector-1, Noida - UPPCB",2026-12-27T06:00:00Z,223.0,28.5898,77.3101,1,live:CPCB CAAQMS via data.gov.in
+"Sector-150, Noida-UPPCB",2026-12-27T06:00:00Z,212.0,28.433336,77.479508,1,live:CPCB CAAQMS via data.gov.in
+"Sector-110, Noida-UPPCB",2026-12-27T06:00:00Z,172.0,28.538314,77.377366,1,live:CPCB CAAQMS via data.gov.in
+"Sector-116, Noida - UPPCB",2026-12-27T06:00:00Z,156.0,28.56923,77.393848,1,live:CPCB CAAQMS via data.gov.in
+"MIET College, Meerut - UPPCB",2026-12-27T06:00:00Z,154.0,28.972677,77.641018,1,live:CPCB CAAQMS via data.gov.in
+"SRM University, Modinagar - UPPCB",2026-12-27T06:00:00Z,147.0,28.798171,77.540243,1,live:CPCB CAAQMS via data.gov.in
+"Ganga Nagar, Meerut - UPPCB",2026-12-27T06:00:00Z,141.0,28.999264,77.7590354,1,live:CPCB CAAQMS via data.gov.in
+"Pallavpuram Phase 2, Meerut - UPPCB",2026-12-27T06:00:00Z,92.0,29.06351,77.709723,1,live:CPCB CAAQMS via data.gov.in
