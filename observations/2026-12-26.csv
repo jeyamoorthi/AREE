@@ -2462,3 +2462,6 @@ station_id,timestamp,pm25,latitude,longitude,n_stations,source
 "Jai Bhim Nagar, Meerut - UPPCB",2026-12-26T23:00:00Z,77.0,28.9535882,77.7622941,1,live:CPCB CAAQMS via data.gov.in
 "Shyam Nagar, Palwal - HSPCB",2026-12-26T23:00:00Z,63.0,28.1485564,77.3320667,1,live:CPCB CAAQMS via data.gov.in
 "General Hospital, Mandikhera(Nuh) - HSPCB",2026-12-26T23:00:00Z,34.0,27.9002,76.9938,1,live:CPCB CAAQMS via data.gov.in
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-26T23:00:00Z,260.0,28.684514,77.536291,1,live:CPCB CAAQMS via data.gov.in
+"Vasundhara, Ghaziabad - UPPCB",2026-12-26T23:00:00Z,254.0,28.6603346,77.3572563,1,live:CPCB CAAQMS via data.gov.in
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-26T23:00:00Z,46.0,28.737621,77.311662,1,live:CPCB CAAQMS via data.gov.in
